@@ -2,4 +2,9 @@
 
 [Open the web app](https://tmm-group.github.io/PerovPilot-Web/) · [Source code](https://github.com/TMM-Group/PerovPilot) · [Releases](https://github.com/TMM-Group/PerovPilot/releases) · [中文入门](https://github.com/TMM-Group/PerovPilot/blob/main/docs/quickstart.zh-CN.md)
 
-This repository hosts the public GitHub Pages build of PerovPilot v0.3.0. Use the [main project](https://github.com/TMM-Group/PerovPilot) for issues, contributions, scientific methods and the optional Python service.\n\nThere is no registration. Computations, device statistics and file parsing run in the browser. In Auto mode, difficult questions, recent context and selected evidence go to a separate DeepSeek gateway. You can disable model calls in Settings. [Usage limits and data flow](https://github.com/TMM-Group/PerovPilot/blob/v0.3.0/docs/agents.md). Third-party notices are under Methodology.\n
+This repository hosts the public GitHub Pages build of PerovPilot v0.4.0. Use the [main project](https://github.com/TMM-Group/PerovPilot) for issues, contributions, scientific methods and the optional Python service.
+
+There is no registration. Computations, device statistics and file parsing run in the browser. In Auto mode, difficult questions, recent context and selected evidence go to a separate DeepSeek gateway. You can disable model calls in Settings. [Usage limits and data flow](https://github.com/TMM-Group/PerovPilot/blob/v0.4.0/docs/agents.md). Third-party notices are under Methodology.
+
+
+Personal DeepSeek or Kimi keys for chat are optional. The browser sends them directly to the provider and keeps them in memory until removal or reload.
