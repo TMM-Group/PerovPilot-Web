@@ -1,4 +1,4 @@
-import{r}from"./index-Cmxd196T.js";const c=`# Device models in v0.4.0
+import{r}from"./index-DEGQYiq7.js";const c=`# Device models in v0.4.0
 
 **Multilayer heterojunction** is the default when entering Device without imported J–V data. Choose p-i-n or n-i-p from the illuminated face, insert films, and run a steady-state simulation. **Ion migration & hysteresis** scans the same geometry forward and backward. **2T tandem** and **4T tandem** connect two steady-state junctions under one filtered spectrum. All four run directly in the browser, including the GitHub Pages build. Device also supports experimental J–V fitting, local SimSS and ZimT, the original single absorber, thickness sweeps and a single diode.
 
@@ -188,18 +188,22 @@ These are numerical regression targets with the default inputs. Tests cover dark
 
 ## 从论文到曲线
 
-1. 在 **Scholar → 导入** 中选择本地 PDF。网页版只在首次需要时加载随应用发布的 PDF.js 和解析进程。无需账号、模型密钥或 Python。离线单文件版内含解析器。
+1. 在 **文献助手 → 导入 PDF / 文件** 中选择本地 PDF。网页版只在首次需要时加载随应用发布的 PDF.js 和解析进程。无需账号、模型密钥或 Python。离线单文件版内含解析器。
 2. 导入后自动打开该文献。先看 **器件性能** 表，再看层序、制备工艺和测试条件。点击页码查看原文摘录和 PDF 原页。表格按单行或同一句中的数据分组，缺项以「—」显示。**器件 CSV** 导出每组参数，**导出原文证据** 可分组导出带页码的摘录。文献库 JSON 保留完整记录。
 3. 如果识别出带单位的两列电压和电流密度或电流扫描表，可直接查看曲线。只有 Voc、Jsc、FF 和 PCE 汇总值时，无法唯一确定曲线。请使用原图取点。
 4. 选择 **提取 J–V / I–V 曲线**。若检测到可识别的线性刻度，会自动打开对应图页、预填轴范围并显示三个标记点。请核对单位、标记点与原图刻度，必要时点击 **重新标定**。页码旁的问号仅表示本页提及关键词。图片型坐标图需手动输入横纵轴刻度及单位，再按左下、右下、左上顺序点击三个对应点。可放大并滚动到目标图。
 5. 按扫描顺序点选同一条曲线，覆盖短路和开路两个交点，在拐点附近多取点。也可使用 **按颜色追踪** 点击清晰的彩色曲线。检查叠加的洋红色点，必要时在轨迹两端补取图中可见的点。灰黑、重叠或断续曲线宜手动取点。切换取点方式、页面或关闭原图会清除未导出的选点。
-6. I–V 电流必须填写正的有效面积（cm²），再转换为电流密度。确认入射功率，默认值为 100 mW/cm²。**送至 Analyst** 仅接受电压严格单调、包含或跨过 V = 0、且电流只有一个非零电压过零点的扫描。可继续在 Device 拟合。导出的曲线 JSON 含原始点、单位、来源和标定信息，CSV 保留原始电压与电流方向，转换至 V 和 mA/cm²。
+6. I–V 电流必须填写正的有效面积（cm²），再转换为电流密度。确认入射功率，默认值为 100 mW/cm²。**送至数据分析** 仅接受电压严格单调、包含或跨过 V = 0、且电流只有一个非零电压过零点的扫描。可继续在 Device 拟合。导出的曲线 JSON 含原始点、单位、来源和标定信息，CSV 保留原始电压与电流方向，转换至 V 和 mA/cm²。
+
+打开文献后，解析汇总中会显示器件、工艺和测试数据的数量。层序图只表示材料顺序，厚度不按比例绘制。保持率条形图来自原文终点数据，不能用于推断中间时刻的变化。
+
+在曲线页可选择自动检测到的子图和彩色曲线。请对照原图核实坐标、曲线与样品的对应关系，确认后再导出或传给数据分析。坐标无法识别、曲线重叠或灰度图应改用人工标定和取点。
 
 ## Data and privacy
 
 Open **Scholar → Import** and select a trusted local PDF. The Pages build loads the PDF reader and worker from the same site on demand. The single-file build includes both. Reading and rendering run in the browser without sending PDF bytes to the server. Extracted bibliographic records, snippets, table values and study history can persist in browser storage. Reimport the original file after reloading to view figures again. Use Settings to clear local records. Crossref searches send the typed query. For optional Pilot model requests, see [agent data boundaries](agents.md).
 
-Limits are 10 MiB, 100 pages and 500,000 extracted characters per PDF. Password-protected documents must be unlocked first. There is no OCR. Pages without selectable text can still be viewed and digitized if the renderer supports their images and fonts. Very large embedded images, unusual font encodings and some codecs may not render correctly. The reader caps individual images at 16 million pixels and fits the page within 2400 × 3400 pixels. Check the original document for missing content.
+Limits are 10 MiB, 100 pages and 500,000 extracted characters per PDF. Password-protected documents must be unlocked first. There is no general-purpose text OCR. Pages without selectable text can still be viewed and digitized if the renderer supports their images and fonts. Very large embedded images, unusual font encodings and some codecs may not render correctly. The reader caps individual images at 16 million pixels and fits the page within 2400 × 3400 pixels. Check the original document for missing content.
 
 ## Evidence and provenance
 
@@ -213,7 +217,9 @@ Limits are 10 MiB, 100 pages and 500,000 extracted characters per PDF. Password-
 
 Choose **Digitize J–V / I–V**. On unrotated pages with readable voltage (V) and current density (mA/cm²) labels and at least four equally spaced numeric ticks on each linear axis, the reader may detect the plot, zoom to it and prefill the tick limits. The outer labelled ticks can fall inside the frame. Verify the three markers against the printed ticks, then click a colored series to trace it. Change panels with **Plot**. Use **Recalibrate** if any marker is misplaced.
 
-For image-only figures or unrecognized axes, select the page manually. A question mark indicates a keyword hit. Use level, linear axes only. Enter axis units and printed limits. Mark the lower left, lower right and upper left corners in that order. Zoom and scroll to inspect a small panel. For a plotted pixel at (x, y), the horizontal value is X₀ + (x − x₀)(X₁ − X₀)/(x₁ − x₀). The vertical value follows the same rule, accounting for downward image coordinates.
+For embedded raster panels, the local reader searches for plot frames and checks the spacing of numeric tick labels. Color tracking proposes candidate traces. Inspect the overlay, units and sample identity and confirm the trace before export. Curves with overlapping colors or low contrast may need manual correction.
+
+For unrecognized axes, select the page manually. A question mark indicates a keyword hit. Use level, linear axes only. Enter axis units and printed limits. Mark the lower left, lower right and upper left corners in that order. Zoom and scroll to inspect a small panel. For a plotted pixel at (x, y), the horizontal value is X₀ + (x − x₀)(X₁ − X₀)/(x₁ − x₀). The vertical value follows the same rule, accounting for downward image coordinates.
 
 Pick points in one scan direction, including both intercepts and several points around the knee. **Trace color** searches in both horizontal directions from a selected colored pixel, following nearby matching pixels column by column. It skips gaps without filling them and stops after seven consecutive missing columns. Markers, nearby series, line widths and antialiasing can shift or interrupt a trace. Check the magenta overlay. Add visible missing endpoints manually or use manual selection for gray or overlapping curves. Switching mode, page or closing the figure clears unsaved selections.
 
@@ -243,12 +249,18 @@ Use 0.1 cm² for this synthetic example only.
 
 ## 中文操作
 
-1. 打开 **数据与机器学习 → Perovskite Atlas → 同步器件**。首次下载公开器件表并校验行数、列名和 SHA-256。以后进入此页自动检查版本。上游按完整 Parquet 文件发布，内容变化时需下载新版文件，浏览器按器件 ID 增量写入新增、修改和撤回的记录。无网络时仍可查询已有缓存。浏览器禁用 IndexedDB 时仅当次会话可用。
-2. 按数据集（PDP v1.0.1、NOMAD、PERLA Extract v2）、组分、传输层、结构或 DOI 筛选。点击器件 ID，查看层序、Jsc、FF、T80 和测试条件。缺失值显示为破折号。勾选 **文献库中已有 DOI** 查看已导入文献对应的器件。点击论文年份可在 Scholar 查 DOI。同篇论文可能包含多个器件，请对照样品编号和测试条件。
+1. 打开 **数据分析 → 文献数据 → 器件数据 → 同步器件**。首次下载公开器件表并校验行数、列名和 SHA-256。以后进入此页自动检查版本。上游按完整 Parquet 文件发布，内容变化时需下载新版文件，浏览器按器件 ID 增量写入新增、修改和撤回的记录。无网络时仍可查询已有缓存。浏览器禁用 IndexedDB 时仅当次会话可用。
+2. 按数据集（PDP v1.0.1、NOMAD、PERLA Extract v2）、组分、传输层、结构或 DOI 筛选。点击器件 ID，查看层序、Jsc、FF、T80 和测试条件。缺失值显示为破折号。勾选 **文献库中已有 DOI** 查看已导入文献对应的器件。点击论文年份可在文献助手查 DOI。同篇论文可能包含多个器件，请对照样品编号和测试条件。
 3. 点击 **用于 PCE 训练 → 训练 3 个模型**。默认按 DOI 分组交叉验证，比较岭回归、随机森林和梯度提升树。点击模型名称切换预测图、残差图和 SHAP。CSV 包含全部折外预测及 Atlas 编号。SHAP 的 JSON 包含特征顺序、背景样本行号、所解释的样本及其预测与贡献值。更换页面前请导出，历史记录只存摘要。
-4. 打开 Atlas 页下方 **剑桥实验 J–V 曲线 → 获取曲线**，选择实验曲线后可进入器件仿真进行拟合。数据来自 D. Kim 等人，限非商业用途，请保留来源和许可说明。
-5. 在 **实验曲线与老化** 选择数据集并点击 **加载序列**。可查看剑桥 EQE 或原始电流符号的 J–V、PERLA 稳定性及 Hartono 老化曲线。选择样品和指标后下载 CSV。老化数据按输入的样品编号分块读取，每 10 分钟采样一次，保持率以首次 PCE 为基准。请保留导出文件内的 DOI、来源和使用条款。
-6. 在 **文献与知识** 导入山海 RIS，或选择文献根目录的 \`.shanhai/catalog.json\` 本地预览并按页合并。重复导入时优先使用 DOI，再按山海编号或规范化标题和年份去重。不同 DOI 分开保留。仅导入题录及可用摘要，正文与私有笔记留在山海。不要导入含本地令牌的 HTML。
+4. 打开 **文献数据 → J–V 分析 → 获取曲线**，选择实验曲线后可进入器件仿真进行拟合。数据来自 D. Kim 等人，限非商业用途，请保留来源和许可说明。
+5. 在 **文献数据** 选择原始 J–V、EQE、稳定性或寿命与老化并点击 **加载序列**。可查看剑桥 EQE 或原始电流符号的 J–V、PERLA 稳定性及 Hartono 老化曲线。选择样品和指标后下载 CSV。老化数据按输入的样品编号分块读取，每 10 分钟采样一次，保持率以首次 PCE 为基准。请保留导出文件内的 DOI、来源和使用条款。
+6. 在 **文献助手** 导入山海 RIS，或选择文献根目录的 \`.shanhai/catalog.json\` 本地预览并按页合并。重复导入时优先使用 DOI，再按山海编号或规范化标题和年份去重。不同 DOI 分开保留。仅导入题录及可用摘要，正文与私有笔记留在山海。不要导入含本地令牌的 HTML。
+
+### 导入个人数据
+
+**数据分析 → 用户导入** 可读取两列 J–V、EQE 或器件寿命数据。请先下载对应示例核对单位。EQE 积分仅覆盖实测波段与 AM1.5G 参考光谱的重叠部分。寿命以首个测量值为基准，按首次穿越 90% 和 80% 的相邻数据点作线性插值，未达到阈值时不外推。请在离开前下载完整数据，大曲线的历史记录仅保留约 2500 个采样点。
+
+**文献数据 → 本地文献** 列出文献助手提取的同组器件参数，可回到原文核对。**机器学习** 的预测、残差与 SHAP 通过结果区选项卡切换。
 
 ### 直接连接山海全文索引
 
@@ -312,10 +324,14 @@ Please cite [Perovskite Atlas and its source notices](https://github.com/TMM-Gro
 1. 在「晶体结构」中在线查询化学式，选定条目后点「载入结构」。也可选离线条目、导入 POSCAR 或 CONTCAR，或在「建模」里新建立方 ABX₃。检索 MAPbI₃ 用 CH3NH3PbI3，检索 FAPbI₃ 用 CH5N2PbI3。
 2. 拖动晶胞可旋转，滚轮或双指可缩放，双击可复位。点选原子查看 POSCAR 序号和分数坐标，点「编辑位点」可将序号带入建模页。边界副本不增加原子数，近邻连线仅供参考。设置 a、b、c 的重复次数可扩胞。要在整个超胞中仅替换一个原子，请先扩胞，重复次数自动恢复为 1 后按新 POSCAR 的 1 起始序号编辑。空位和应变模型需要另行检查化学合理性、电荷及结构弛豫。
 3. 在「VASP 输入」选择静态、固定晶胞弛豫、态密度或光学响应。生成后按文件名切换预览，可复制、单独下载或下载 ZIP，在本地按屏幕显示的顺序准备授权 POTCAR。选择 KSPACING 时请确认目录中没有旧 KPOINTS。完成弛豫后可重新导入 CONTCAR。
-4. 在本地运行 VASP 并核对收敛。将同一体系的文件一起拖入「结果与 SLME」左侧上传区。右侧自动展示能量、能带、态密度或光谱。按文件名和图表标签切换，导出 SVG 或完整 CSV。成功导入新批次后会替换原有结果。
-5. 导入吸收系数谱后，右侧才会出现「SLME」标签。估算需要两项带隙数据。可用 LOPTICS 输出的 vasprun.xml 或 OUTCAR，或导入两列吸收谱。请确认直接跃迁是否允许，再使用候选值。SLME 是理论筛选上限，无法由单一带隙推断实测效率。估算后可下载 J–V、25–2000 nm 的厚度扫描表及参数。请在离开本页前导出。
+4. 在本地运行 VASP 并核对收敛。将同一体系的文件一起拖入「结果」左侧上传区。右侧自动展示能量、能带、态密度或光谱。按文件名和图表标签切换，导出 SVG 或完整 CSV。成功导入新批次后会替换原有结果。
+5. 「结果」页可直接查看 SLME 要求并进入光学计算设置。估算需要含 LOPTICS 介电函数的 vasprun.xml 或 OUTCAR，以及基本带隙和最低允许直接跃迁能。请确认直接跃迁是否允许，再使用候选值。SLME 是理论筛选上限，无法由单一带隙推断实测效率。估算后可下载 J–V、25–2000 nm 的厚度扫描表及参数。请在离开本页前导出。
+
+结构图上方显示空间群。晶体计算在本机使用 moyo 分析最多 512 个位点，默认位置容差为 0.0001 Å。结构库的原始标注可能与当前结构分析不同，可对照查看。
 
 ## Structure sources and geometry
+
+[moyo](https://github.com/spglib/moyo) evaluates symmetry locally on the current cell, up to 512 sites at a position tolerance of 0.0001 Å. The viewer distinguishes a database assignment from symmetry identified for the displayed coordinates.
 
 Search uses the [Alexandria PBE OPTIMADE API](https://alexandria.icams.rub.de/pbe/v1/structures). Only the reduced chemical formula and fixed query options are sent on search. The request omits credentials. Use element symbols and positive integer counts. Repeated symbols are summed and the formula is reduced in lexicographic order. The app screens the first 12 records for ordered 3D cells, checks the stoichiometry and converts Cartesian sites to a grouped Direct POSCAR. Disordered structures and incomplete records are skipped. A matching composition alone does not establish a perovskite phase or stability.
 
@@ -355,7 +371,6 @@ The [local text readers](../src/atomResults.js) handle uncompressed files. Drop 
 | OUTCAR | Ionic TOTEN from free-energy blocks, last Fermi energy, NBANDS and first density or unlabelled optical tensor pair. Missing final timing triggers a warning. |
 | OSZICAR | Ionic F values from relaxation or static steps. Curves show the change relative to the last value. CSV gives absolute values. |
 | vasprun.xml | Standard complete VASP text XML. Reads ionic free energies and the last calculation's total DOS, eigenvalues and first unlabelled or density-density dielectric array. Checks spin settings and limits XML eigenvalue conversion to one million band entries. Unsupported band or DOS channels produce warnings. |
-| Absorption CSV, TSV, DAT, TXT | Two columns, ascending photon energy in eV and α in cm⁻¹. Optional header \`energy_eV,alpha_cm^-1\`. An absorption coefficient differs from absorbance. Use a fine energy grid around the onset. |
 
 The sampled fundamental gap is CBM minus VBM. The smallest vertical gap uses a common k point. They are classed as direct when they agree within 10⁻⁶ eV. A sparse mesh can miss extrema. A direct transition can be symmetry forbidden. Validate any transfer of a Kohn–Sham gap to Device experimentally.
 
@@ -399,7 +414,9 @@ The public GitHub Pages build defaults to **Automatic** (local knowledge, then D
 
 ## Personal keys for browser chat
 
-In **Settings → Personal API keys**, enter a key and a supported chat model identifier. **Use key** selects it for questions that need a model. Local evidence and calculations still run first. The tab sends the authorization header directly to the selected official host listed below. Your provider account pays for these requests. The public gateway does not receive these credentials. Personal keys are held in memory only. Remove a key with its trash button or reload to clear both. Reload also resets local excerpt sharing. Use only trusted pages and browser extensions.
+In **Settings → Personal API keys**, enter a key and a supported chat model identifier. **Use key** selects it for questions that need a model. Local evidence and calculations still run first. The tab sends the authorization header directly to the selected provider. Your provider account pays for these requests. The public gateway does not receive these credentials. Personal keys are held in memory only. Remove a key with its trash button or reload to clear all connections. Reload also resets local excerpt sharing. Use only trusted pages and browser extensions.
+
+The **Custom API** form uses the OpenAI-compatible Chat Completions format for chat only. Enter the exact model ID and a trusted HTTPS base or full endpoint. A bare host uses \`/v1/chat/completions\`. An explicit base path is extended with \`/chat/completions\`. HTTP works on loopback when allowed by the browser. A bearer key is optional for servers that do not require authentication. The form displays the final URL, blocks redirects, and holds the settings in memory. The server must allow browser requests from the application origin. Provider-specific web tools are disabled for this connection.
 
 Local excerpts are disabled by default. Enable them in Settings for this session only if the selected provider may process the summaries. Switching providers during the session retains that choice. Check provider access and billing if a request fails. Some browser policies can block direct cross-origin requests. In that case, use the Python service.
 
@@ -458,4 +475,4 @@ For a numerical result, check the **evidence number** beside the displayed metho
 
 同一次任务中的规划、专业工具选择和独立复核均由所选模型分角色完成。模型会收到问题、器件参数、训练表列名及工具结果摘要。分析本地文件时需在设置中允许本次会话发送摘要，启用山海索引需在设置中单独勾选，每次查询最多发送五条题名、年份及 DOI。请先确认这些信息可以发送给服务商。原始文件、全文、逐点曲线和逐行训练数据保留在本地。复核结论仍需研究者检查，尤其要核对模型假设、实验条件与数据来源。
 `,o=[["Device","drift",c],["Scholar","scholar",d],["Analyst","data",h],["Atom","atom",p],["Pilot","agents",m]].flatMap(([e,t,n])=>{let a=e;return n.replace(/```[^]*?```/g,"").split(/\n{2,}/).flatMap(i=>i.startsWith("#")?(a=i.split(`
-`)[0].replace(/^#+ /,""),[]):i.replace(/\[([^\]]+)\]\([^)]+\)/g,"$1").replace(/[`*]/g,"").trim().split(/\n(?=[-\d])|(?<=[。\.])\s+(?=.{230})/).filter(s=>s.length>=28).flatMap(s=>(s.match(/[\s\S]{1,500}/g)||[]).map(l=>({title:e+" · "+a,text:l,page:e,url:"https://github.com/TMM-Group/PerovPilot/blob/v0.4.1/docs/"+t+".md"}))))});function f(e,t){const n=r(e,o,4);return!n.length&&t?r(t.text,o.filter(a=>a.page===t.page),2):n.slice(0,2)}export{f as searchMethods};
+`)[0].replace(/^#+ /,""),[]):i.replace(/\[([^\]]+)\]\([^)]+\)/g,"$1").replace(/[`*]/g,"").trim().split(/\n(?=[-\d])|(?<=[。\.])\s+(?=.{230})/).filter(s=>s.length>=28).flatMap(s=>(s.match(/[\s\S]{1,500}/g)||[]).map(l=>({title:e+" · "+a,text:l,page:e,url:"https://github.com/TMM-Group/PerovPilot/blob/v0.5.0/docs/"+t+".md"}))))});function f(e,t){const n=r(e,o,4);return!n.length&&t?r(t.text,o.filter(a=>a.page===t.page),2):n.slice(0,2)}export{f as searchMethods};
