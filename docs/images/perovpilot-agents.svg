@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="666" viewBox="0 0 1200 666" role="img" aria-labelledby="title desc" xml:lang="en">
   <title id="title">PerovPilot multi-agent collaboration in local mode</title>
-  <desc id="desc">Pilot receives the research question. The planner schedules specialist tasks. Scholar, Analyst, Atom and Device select tools as needed, one task at a time. The browser executes tools and records numbered evidence. The reviewer can request further tasks, accept the evidence or flag gaps. Pilot presents the results and limitations.</desc>
+  <desc id="desc">In Model team mode, Pilot receives the research question. The planner schedules specialist tasks. Scholar, Analyst, Atom and Device select tools as needed, one task at a time. The browser executes tools and records numbered evidence. The reviewer can request further tasks, accept the evidence or flag gaps. Pilot presents the results and limitations.</desc>
   <defs>
     <linearGradient id="brand" x2=".8" y2="1"><stop stop-color="#bbf7e7"/><stop offset="1" stop-color="#1aa890"/></linearGradient>
     <linearGradient id="panel" x2="1" y2=".35"><stop stop-color="#065e56"/><stop offset="1" stop-color="#088674"/></linearGradient>
@@ -42,7 +42,7 @@
   <text x="470" y="65" class="role" style="fill:white">Planner</text>
   <text x="470" y="96" class="detail" style="fill:#e2fffa">Selects and orders tasks</text>
   <g transform="translate(849 42)">
-    <text y="15" font-size="17" font-weight="700" letter-spacing="1.8" style="fill:#00786b">LOCAL AGENT MODE</text>
+    <text y="15" font-size="17" font-weight="700" letter-spacing="1.8" style="fill:#00786b">MODEL TEAM</text>
     <text y="43" class="detail">One model, six roles</text>
     <text y="69" class="caption">One specialist task at a time</text>
   </g>
