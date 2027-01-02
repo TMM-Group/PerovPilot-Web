@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="666" viewBox="0 0 1200 666" role="img" aria-labelledby="title desc" xml:lang="en">
-  <title id="title">PerovPilot multi-agent collaboration in local mode</title>
-  <desc id="desc">In Model team mode, Pilot receives the research question. The planner schedules specialist tasks. Scholar, Analyst, Atom and Device select tools as needed, one task at a time. The browser executes tools and records numbered evidence. The reviewer can request further tasks, accept the evidence or flag gaps. Pilot presents the results and limitations.</desc>
+  <title id="title">PerovPilot agent team and scientific tools</title>
+  <desc id="desc">Pilot plans the work. Scholar retrieves papers. Analyst fits J–V curves and trains ML models. Atom supports crystal analysis, DFT workflows and molecular dynamics. Device runs solar cell simulations. The reviewer checks results before reporting. Model-guided review can request more tasks. Researchers start DFT and MD jobs in Atom.</desc>
   <defs>
     <linearGradient id="brand" x2=".8" y2="1"><stop stop-color="#bbf7e7"/><stop offset="1" stop-color="#1aa890"/></linearGradient>
     <linearGradient id="panel" x2="1" y2=".35"><stop stop-color="#065e56"/><stop offset="1" stop-color="#088674"/></linearGradient>
@@ -42,9 +42,9 @@
   <text x="470" y="65" class="role" style="fill:white">Planner</text>
   <text x="470" y="96" class="detail" style="fill:#e2fffa">Selects and orders tasks</text>
   <g transform="translate(849 42)">
-    <text y="15" font-size="17" font-weight="700" letter-spacing="1.8" style="fill:#00786b">MODEL TEAM</text>
-    <text y="43" class="detail">One model, six roles</text>
-    <text y="69" class="caption">One specialist task at a time</text>
+    <text y="15" font-size="17" font-weight="700" letter-spacing="1.8" style="fill:#00786b">AGENT TEAM</text>
+    <text y="43" class="detail">Local rules or one model</text>
+    <text y="69" class="caption">Four specialists, six roles</text>
   </g>
   <!-- Dispatch bus. The returning path joins the tasks, not a second planner call. -->
   <g class="link">
@@ -88,7 +88,7 @@
     </g>
     <text class="role" x="446" y="346" style="fill:#087569">Analyst</text>
     <text class="detail" x="446" y="379">Fit J–V curves</text>
-    <text class="detail" x="446" y="405">and train models</text>
+    <text class="detail" x="446" y="405">and train ML models</text>
     <!-- Perovskite cell, one octahedral site and its neighbors -->
     <g transform="translate(726 263)">
       <path d="M-49-30-13-48 49-32 13-14ZM-49 32-13 14 49 30 13 48ZM-49-30V32M-13-48V14M49-32V30M13-14V48" stroke="#799cb9" stroke-width="2" fill="none"/>
@@ -106,8 +106,8 @@
       <circle cx="13" cy="-14" r="7" fill="url(#teal)"/><circle cx="13" cy="48" r="7" fill="url(#teal)"/>
     </g>
     <text class="role" x="726" y="346" style="fill:#276aa3">Atom</text>
-    <text class="detail" x="726" y="379">Inspect POSCAR</text>
-    <text class="detail" x="726" y="405">cell geometry</text>
+    <text class="detail" x="726" y="379">Crystal structures</text>
+    <text x="726" y="405" font-size="19" style="fill:#415963">DFT, MD and ML potentials</text>
     <!-- Exploded solar-cell stack -->
     <g transform="translate(1006 230)" stroke-linejoin="round">
       <path d="M-66 45 0 24 66 45V55L0 77-66 55Z" fill="#8e7bba"/>
@@ -143,14 +143,14 @@
     <circle cx="479" cy="544" r="18"/><path d="m470 544 6 6 12-13m5 21 12 12"/>
     <path d="M846 524H869L881 536V567H846ZM869 524V536H881M855 544H872M855 552H872M855 560H864"/>
   </g>
-  <text class="role" x="117" y="539">Browser tools</text>
-  <text class="detail" x="117" y="570">Run tools and log data</text>
+  <text class="role" x="117" y="539">Tool results</text>
+  <text class="detail" x="117" y="570">Inputs and evidence</text>
   <text class="role" x="518" y="539" style="fill:#056e5e">Reviewer</text>
   <text class="detail" x="518" y="570">Checks evidence</text>
   <text class="role" x="896" y="539">Study report</text>
   <text class="detail" x="896" y="570">Findings and limits</text>
-  <text x="38" y="638" class="caption">Up to 7 specialist calls and 3 review rounds</text>
+  <text x="38" y="638" class="caption">Researchers start DFT and MD runs in Atom.</text>
   <path d="M595 595V618Q595 632 609 632H1154Q1169 632 1169 617V173Q1169 158 1154 158H1081" class="route" marker-end="url(#back)"/>
   <rect x="715" y="616" width="326" height="32" fill="#f7fbfa"/>
-  <text x="878" y="639" font-weight="bold" font-size="20" text-anchor="middle" style="fill:#047567">Request follow-up tasks</text>
+  <text x="878" y="639" font-weight="bold" font-size="20" text-anchor="middle" style="fill:#047567">Model review · follow-up tasks</text>
 </svg>
